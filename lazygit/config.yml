@@ -1,0 +1,30 @@
+# lazygit config 
+gui:
+  nerdFontsVersion: "3"
+  showIcons: true
+  showFileTree: true
+  showRandomTip: false
+  showCommandLog: false
+  showBottomLine: true
+  mouseEvents: true
+  skipDiscardChangeWarning: false
+  skipStashWarning: false
+  skipNoStagedFilesWarning: false
+  theme:
+    activeBorderColor:
+      - blue
+      - bold
+    inactiveBorderColor:
+      - white
+    selectedLineBgColor:
+      - reverse
+git:
+  diffRenderers:
+    - colorArg: always
+      command: less -R
+  autoFetch: true
+  autoRefresh: true
+  branchLogCmd: git log --oneline --graph --decorate --color=always {{branchName}} --`
+confirmOnQuit: false
+os:
+  editPreset: nvim

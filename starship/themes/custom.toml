@@ -1,0 +1,107 @@
+# ~/.config/starship/starship.toml
+
+add_newline = true
+palette = "custom"
+
+format = """
+$username$hostname$directory$git_branch$git_status$nodejs$python$golang$rust$time
+$character
+"""
+
+[palettes.custom]
+pink = "#f5a9b8"
+peach = "#fab387"
+blue = "#89b4fa"
+lavender = "#b4befe"
+green = "#a6e3a1"
+red = "#f38ba8"
+yellow = "#f9e2af"
+cyan = "#94e2d5"
+text = "#cdd6f4"
+base = "#11111b"
+surface = "#313244"
+
+[os]
+disabled = false
+format = "[ $symbol ](fg:#11111b bg:pink)"
+
+
+[os.symbols]
+Macos = " "
+Linux = "󰌽"
+Arch = "󰣇"
+Mint = "󰣭"
+Ubuntu = "󰕈"
+SUSE = ""
+Fedora = "󰣛"
+
+
+
+[username]
+show_always = true
+style_user = "fg:#11111b bg:pink bold"
+format = "[  $user ]($style)[](fg:pink bg:peach)"
+
+[hostname]
+ssh_only = true
+style = "bg:peach fg:base bold"
+format = "[ 󰣀 $hostname ]($style)[](fg:peach bg:blue)"
+
+[directory]
+home_symbol = " ~"
+read_only = " 󰌾"
+truncation_length = 3
+truncate_to_repo = false
+style = "bg:peach fg:base bold"
+read_only_style = "bg:peach fg:red bold"
+format = "[ $path ]($style)[$read_only]($read_only_style)[](fg:peach bg:blue)"
+
+[directory.substitutions]
+"Documents" = "󰈙 Documents"
+"Downloads" = " Downloads"
+"Music" = "󰝚 Music"
+"Pictures" = " Pictures"
+"Videos" = "󰃽 Videos"
+"Developer" = "󰲋 Developer"
+"Projects" = "󱌢 Projects"
+".config" = " Config"
+"Desktop" = " Desktop"
+
+[git_branch]
+symbol = " "
+style = "bg:blue fg:base bold"
+format = "[ $symbol$branch ]($style)"
+
+[git_status]
+style = "bg:blue fg:base bold"
+format = "[$all_status$ahead_behind ]($style)"
+
+[nodejs]
+symbol = " "
+style = "bg:blue fg:base bold"
+format = "[ $symbol$version ]($style)"
+
+[python]
+symbol = " "
+style = "bg:blue fg:base bold"
+format = "[ $symbol$version ]($style)"
+
+[golang]
+symbol = " "
+style = "bg:blue fg:base bold"
+format = "[ $symbol$version ]($style)"
+
+[rust]
+symbol = " "
+style = "bg:blue fg:base bold"
+format = "[ $symbol$version ]($style)"
+
+[time]
+disabled = false
+time_format = "%I:%M %p"
+style = "bg:lavender fg:base bold"
+format = "[](fg:blue bg:lavender)[ 󰥔 $time ]($style)[](fg:lavender)"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"

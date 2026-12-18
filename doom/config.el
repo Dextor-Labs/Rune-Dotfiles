@@ -75,7 +75,8 @@
         "~/Developer/Org/projects.org"
         "~/Developer/Org/calendar.org"
         "~/Developer/Org/notes.org"
-        "~/Developer/Org/journal/journal.org"))
+        "~/Developer/Org/journal/journal.org"
+        "~/Developer/Org/Programing"))
 
 (setq org-default-notes-file "~/Developer/Org/notes.org")
 

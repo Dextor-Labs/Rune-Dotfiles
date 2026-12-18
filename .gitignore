@@ -32,3 +32,68 @@ nvim/.cache/
 .cache/
 dist/
 build/
+
+# icon must end with two
+Icon?
+
+
+# Thumbnails
+._*
+
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# ----------------------
+# Editor / IDE files
+# ----------------------
+
+# VS Code
+.vscode/
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+
+# Neovim swap files
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+
+# ----------------------
+# Terminal / CLI tools
+# ----------------------
+
+# tmux logs (optional)
+*.log
+
+# ----------------------
+# Node / JS
+# ----------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------------
+# Misc
+# ----------------------
+.env
+.env.local
+
