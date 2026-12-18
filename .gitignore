@@ -90,10 +90,47 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
+# Python
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 # ----------------------
 # Misc
 # ----------------------
 .env
 .env.local
+*.env
+.env.*
+# Security and credentials
+.ssh/
+.gnupg/
+.aws/
+.secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+.netrc
+.npmrc
+.git-credentials
+
+# Rust
+/target/
+
+# Linux
+.directory
+.nfs*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Emacs
+auto-save-list/
+*.elc
+\#*\#
+.\#*
 
