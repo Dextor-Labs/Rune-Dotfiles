@@ -1,0 +1,26 @@
+# =====================================
+# Dexters Labs - GNU Nano Configuration
+# =====================================
+
+# Modern keyboard shortcuts
+#set modernbindings
+
+# Editor settings
+set linenumbers
+set autoindent
+set tabsize 4
+set softwrap
+set atblanks
+#set mouse
+set indicator
+
+# interface colours
+set titlecolor bold,black,cyan
+set statuscolor bold,black,cyan
+set numbercolor grey
+set keycolor bold,lightcyan
+set functioncolor white
+set selectedcolor black,lightmagenta
+
+# Syntax highlighting
+include "/opt/homebrew/share/nano/*.nanorc"
